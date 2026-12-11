@@ -143,9 +143,13 @@
 <p align="center">
 <img src="media/все2.jpg" width="400">
 </p>
+
 <p align="center">
-[![Скачать микро-концерт](<img width="1761" height="759" alt="6 2 1" src="media/эпизод.png" />)](https://github.com/Meyriska/nanocats-servo-pusher/blob/main/media/соревнование.mp4)
+  <a href="https://github.com/Meyriska/nanocats-servo-pusher/blob/main/media/соревнование.mp4">
+    <img src="media/эпизод.png" width="700" alt="Смотреть видео с соревнований">
+  </a>
 </p>
+
 
 </details>
 
