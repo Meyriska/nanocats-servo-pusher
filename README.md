@@ -49,7 +49,7 @@
 * Хлорид натрия ($NaCl$) — 2.5 г.
 
 <p align="center">
-<img src="media/1.jpg" width="350"><img src="media/2.jpg" width="350">
+<img src="media/травление1.jpg" width="350"><img src="media/травление2.jpg" width="350"><img src="media/плата.jpg" width="350"><img src="media/покраска1.jpg" width="350">img src="media/покраска2.jpg" width="350">
 </p>
 
 </details>
