@@ -72,7 +72,7 @@
 Пайка элементов выполнена вручную с контролем отсутствия коротких замыканий между соседними дорожками. В память микроконтроллера загружено управляющее ПО (`SUMO_v2_WebSockets.ino`).
 
 <p align="center">
-<img src="media/схема_подключения.png" width="350"><img src="media/итог_схемы2.jpg" width="350">
+<img src="media/схема_подключения.png" width="350"><img src="media/итог_схемы.jpg" width="350">
 </p>
 
 </details>
@@ -92,10 +92,7 @@
 Размеры рабочей зоны рассчитаны под диаметр игрового шара **36,7 мм**. Профиль контактной поверхности спроектирован так, чтобы линия действия толкающей силы проходила максимально близко к центру масс шара и была направлена по нормали к его сфере — это исключает паразитное подбрасывание или заклинивание шара под днищем.
 
 <p align="center">
-<img src="media/кронштейн_толкателя.jpg" width="350">
-</p>
-<p align="center">
-<img src="media/толкатель.jpg" width="350">
+<img src="media/кронштейн_толкателя.jpg" width="350"><img src="media/толкатель.jpg" width="350">
 </p>
 
 </details>
@@ -110,7 +107,7 @@
 Кинематическая схема шарнирно-рычажного механизма преобразует вращательное движение качалки сервопривода SG90 в возвратно-поступательное перемещение толкателя в горизонтальной и вертикальной плоскостях.
 
 <p align="center">
-<img src="media/итог1.jpg" width="300"><img src="media/итог2.jpg" width="300"><img src="media/итог3.jpg" width="300">
+<img src="media/итог1.jpg" width="250"><img src="media/итог2.jpg" width="250"><img src="media/итог3.jpg" width="250">
 </p>
 
 </details>
@@ -143,9 +140,13 @@
 <p align="center">
 <img src="media/все2.jpg" width="400">
 </p>
+
 <p align="center">
-[![Скачать микро-концерт](<img width="1761" height="759" alt="6 2 1" src="media/эпизод.png" />)](https://github.com/Meyriska/nanocats-servo-pusher/blob/main/media/соревнование.mp4)
+  <a href="https://github.com/Meyriska/nanocats-servo-pusher/blob/main/media/соревнование.mp4">
+    <img src="media/эпизод.png" width="700" alt="Смотреть видео с соревнований">
+  </a>
 </p>
+
 
 </details>
 
