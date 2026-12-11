@@ -1,7 +1,7 @@
 Всем кискам "Пис!" - я из НИТУ МИСИС
 
 <p align="center">
-<img src="media/stitch_and_toy.gif" width="100"><img src="media/stitch_with_toy.gif" width="100"><img src="media/stitch_and_toy.gif" width="100"><img src="media/stitch_with_toy.gif" width="100"><img src="media/stitch_and_toy.gif" width="100">
+<img src="media/cattt.gif" width="100"><img src="media/sleepy.gif" width="100"><img src="media/cattt.gif" width="100"><img src="media/sleepy.gif" width="100"><img src="media/cattt.gif" width="100">
 </p>
 
 # RoboBilliards: Робот с дистанционным управлением
