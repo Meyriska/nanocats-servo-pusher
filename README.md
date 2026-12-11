@@ -7,7 +7,7 @@
 # RoboBilliards: Робот с дистанционным управлением
 
 <p align="center">
-<img src="media/7.jpg" width="500">
+<img src="media/тест_в_коридоре1.gif" width="500">
 </p>
 
 ## Содержание
@@ -49,7 +49,7 @@
 * Хлорид натрия ($NaCl$) — 2.5 г.
 
 <p align="center">
-<img src="media/травление1.jpg" width="350"><img src="media/травление2.jpg" width="350"><img src="media/плата.jpg" width="350"><img src="media/покраска1.jpg" width="350">img src="media/покраска2.jpg" width="350">
+<img src="media/травление1.jpg" width="150"><img src="media/травление2.jpg" width="150"><img src="media/плата.jpg" width="150"><img src="media/покраска1.jpg" width="150"><img src="media/покраска2.jpg" width="150">
 </p>
 
 </details>
