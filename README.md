@@ -164,5 +164,5 @@
 ---
 
 ### Источники и материалы
-* [Техническая документация проекта]([https://google.com](https://docs.google.com/document/d/1XdsbtebIyY8kJzSSEsfEhw0jJ3oitd82YO4rZUPU3w/edit?tab=t.0))
-* [Репозиторий базового проекта roboBilliards]([https://github.com](https://github.com/ivanabbakumov/roboBilliards))
+* [Техническая документация проекта]([https://docs.google.com/document/d/1XdsbtebIyY8kJzSSEsfEhw0jJ3oitd82YO4rZUPU3w/edit?tab=t.0])
+* [Репозиторий базового проекта roboBilliards]([https://github.com/ivanabbakumov/roboBilliards])
